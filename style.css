@@ -1,0 +1,1026 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#02020a;
+color:#fff;
+overflow-x:hidden;
+
+}
+
+/* ===========================
+Stars
+=========================== */
+
+#stars{
+
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle,#ffffff 1px,transparent 1px);
+background-size:40px 40px;
+opacity:.2;
+animation:moveStars 90s linear infinite;
+z-index:-3;
+
+}
+
+@keyframes moveStars{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-800px);
+
+}
+
+}
+
+/* ===========================
+Floating Hearts
+=========================== */
+
+#hearts{
+
+position:fixed;
+left:0;
+top:0;
+width:100%;
+height:100%;
+pointer-events:none;
+z-index:-2;
+
+}
+
+.heart{
+
+position:absolute;
+bottom:-40px;
+color:#ff5f8d;
+font-size:18px;
+animation:floatHeart linear forwards;
+
+}
+
+@keyframes floatHeart{
+
+0%{
+
+transform:translateY(0) scale(.5);
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-110vh) scale(1.5);
+opacity:0;
+
+}
+
+}
+
+/* ===========================
+Music Button
+=========================== */
+
+#musicBtn{
+
+position:fixed;
+top:18px;
+right:18px;
+padding:12px 20px;
+border:none;
+border-radius:50px;
+background:#ff4f7b;
+color:white;
+font-size:14px;
+font-weight:600;
+cursor:pointer;
+z-index:999;
+box-shadow:0 0 25px rgba(255,79,123,.45);
+
+transition:.3s;
+
+}
+
+#musicBtn:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ===========================
+Hero
+=========================== */
+
+.hero{
+
+min-height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:25px;
+
+}
+
+.glass{
+
+width:100%;
+max-width:420px;
+
+padding:35px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:28px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.4);
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:40px;
+
+margin-bottom:18px;
+
+color:#ff6a95;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+line-height:32px;
+
+color:#ececec;
+
+margin-bottom:30px;
+
+}
+
+/* ===========================
+Buttons
+=========================== */
+
+button{
+
+padding:14px 34px;
+
+font-size:17px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+background:linear-gradient(135deg,#ff4f7b,#ff8fb3);
+
+color:white;
+
+transition:.35s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 25px rgba(255,70,120,.4);
+
+}
+
+/* ===========================
+Sections
+=========================== */
+
+.section{
+
+padding:90px 20px;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.section h2{
+
+font-size:32px;
+
+margin-bottom:30px;
+
+text-align:center;
+
+color:#ff7da5;
+
+}
+
+.story{
+
+margin-top:30px;
+
+font-size:18px;
+
+line-height:34px;
+
+max-width:700px;
+
+text-align:center;
+
+color:#eeeeee;
+
+}
+
+/* ===========================
+Gallery
+=========================== */
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:1fr;
+
+gap:22px;
+
+width:100%;
+
+max-width:900px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.06);
+
+border-radius:24px;
+
+padding:18px;
+
+text-align:center;
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-6px);
+
+}
+
+.card img{
+
+width:100%;
+
+height:280px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+}
+
+.card h3{
+
+margin-top:15px;
+
+font-size:20px;
+
+color:#ffb4cb;
+
+}
+
+/* images directly */
+
+.gallery img{
+
+width:100%;
+
+height:280px;
+
+object-fit:cover;
+
+border-radius:18px;
+
+transition:.4s;
+
+}
+
+.gallery img:hover{
+
+transform:scale(1.04);
+
+}
+
+/* ===========================
+Letter
+=========================== */
+
+.letter{
+
+background:rgba(255,255,255,.07);
+
+padding:30px;
+
+border-radius:22px;
+
+max-width:800px;
+
+line-height:36px;
+
+font-size:20px;
+
+color:white;
+
+backdrop-filter:blur(16px);
+
+border:1px solid rgba(255,255,255,.12);
+
+}
+
+#typing{
+
+white-space:pre-line;
+
+}
+
+/* ===========================
+Reasons
+=========================== */
+
+.reason{
+
+width:100%;
+
+max-width:420px;
+
+padding:18px;
+
+margin:12px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:18px;
+
+text-align:center;
+
+font-size:19px;
+
+transition:.35s;
+
+}
+
+.reason:hover{
+
+background:#ff5c88;
+
+transform:translateY(-5px);
+
+}
+
+/* ===========================
+Final
+=========================== */
+
+.final{
+
+min-height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+padding:25px;
+
+text-align:center;
+
+}
+
+.final h1{
+
+font-size:42px;
+
+color:#ff6d98;
+
+margin-bottom:25px;
+
+}
+
+.final p{
+
+max-width:700px;
+
+line-height:36px;
+
+font-size:20px;
+
+color:#f0f0f0;
+
+margin-bottom:35px;
+
+}
+
+/* ===========================
+Popup
+=========================== */
+
+#popup{
+
+position:fixed;
+
+left:0;
+
+top:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.8);
+
+display:none;
+
+justify-content:center;
+
+align-items:center;
+
+padding:20px;
+
+z-index:9999;
+
+}
+
+.popup-box{
+
+background:#111;
+
+padding:35px;
+
+border-radius:24px;
+
+text-align:center;
+
+max-width:360px;
+
+width:100%;
+
+border:1px solid rgba(255,255,255,.1);
+
+}
+
+.popup-box h1{
+
+color:#ff709e;
+
+margin:15px 0;
+
+}
+
+.popup-box p{
+
+line-height:30px;
+
+margin-bottom:25px;
+
+}
+
+/* ===========================
+Footer
+=========================== */
+
+footer{
+
+padding:30px;
+
+text-align:center;
+
+color:#999;
+
+font-size:15px;
+
+}
+
+/* ===========================
+Responsive
+=========================== */
+
+@media(min-width:768px){
+
+.gallery{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+}
+
+.section h2{
+
+font-size:42px;
+
+}
+
+}
+/* =====================================
+   GLOWING MOON
+===================================== */
+
+body::before{
+    content:"";
+    position:fixed;
+    top:60px;
+    right:40px;
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:radial-gradient(circle,#fff,#d9e8ff 70%,transparent);
+    box-shadow:
+        0 0 40px rgba(255,255,255,.7),
+        0 0 100px rgba(255,255,255,.3);
+    opacity:.8;
+    z-index:-1;
+}
+
+/* =====================================
+   GLASS SHINE
+===================================== */
+
+.glass,
+.card,
+.letter,
+.reason{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+.glass::before,
+.card::before,
+.letter::before,
+.reason::before{
+
+    content:"";
+    position:absolute;
+    top:-150%;
+    left:-60%;
+    width:40%;
+    height:300%;
+
+    background:rgba(255,255,255,.15);
+
+    transform:rotate(25deg);
+
+    transition:1s;
+
+}
+
+.glass:hover::before,
+.card:hover::before,
+.letter:hover::before,
+.reason:hover::before{
+
+    left:160%;
+
+}
+
+/* =====================================
+   FADE ANIMATION
+===================================== */
+
+.fade{
+
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+
+}
+
+.fade.show{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+/* =====================================
+   FLOAT ANIMATION
+===================================== */
+
+@keyframes floating{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+.card img{
+
+animation:floating 6s ease-in-out infinite;
+
+}
+
+/* =====================================
+   HEART BEAT
+===================================== */
+
+@keyframes heartbeat{
+
+0%{
+
+transform:scale(1);
+
+}
+
+25%{
+
+transform:scale(1.08);
+
+}
+
+50%{
+
+transform:scale(.96);
+
+}
+
+75%{
+
+transform:scale(1.1);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+.hero h1{
+
+animation:heartbeat 3s infinite;
+
+}
+
+/* =====================================
+   BUTTON GLOW
+===================================== */
+
+button{
+
+box-shadow:
+0 0 15px rgba(255,70,130,.3);
+
+}
+
+button:hover{
+
+box-shadow:
+0 0 20px rgba(255,80,140,.5),
+0 0 40px rgba(255,80,140,.4);
+
+}
+
+/* =====================================
+   LETTER
+===================================== */
+
+.letter{
+
+box-shadow:
+
+0 10px 35px rgba(0,0,0,.45);
+
+}
+
+/* =====================================
+   IMAGE EFFECT
+===================================== */
+
+.gallery img{
+
+cursor:pointer;
+
+}
+
+.gallery img:hover{
+
+filter:brightness(1.08);
+
+box-shadow:
+
+0 15px 35px rgba(255,80,140,.35);
+
+}
+
+/* =====================================
+   CUSTOM SCROLLBAR
+===================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#05050f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#ff5d8d;
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#ff7aa5;
+
+}
+
+/* =====================================
+   SECTION SPACING
+===================================== */
+
+section{
+
+position:relative;
+
+}
+
+section::after{
+
+content:"";
+
+position:absolute;
+
+bottom:0;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:120px;
+
+height:2px;
+
+background:rgba(255,255,255,.08);
+
+}
+
+/* =====================================
+   TITLE GRADIENT
+===================================== */
+
+h1,h2{
+
+background:linear-gradient(
+90deg,
+#ff5d8d,
+#ffc1d5
+);
+
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+
+}
+
+/* =====================================
+   CARD SHADOW
+===================================== */
+
+.card{
+
+box-shadow:
+
+0 15px 30px rgba(0,0,0,.3);
+
+}
+
+.card:hover{
+
+box-shadow:
+
+0 25px 50px rgba(255,90,140,.25);
+
+}
+
+/* =====================================
+   REASON EFFECT
+===================================== */
+
+.reason{
+
+box-shadow:
+
+0 10px 25px rgba(0,0,0,.25);
+
+}
+
+.reason:hover{
+
+color:white;
+
+}
+
+/* =====================================
+   POPUP ANIMATION
+===================================== */
+
+.popup-box{
+
+animation:popup .5s ease;
+
+}
+
+@keyframes popup{
+
+0%{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+100%{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer{
+
+background:#04040d;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media(max-width:500px){
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+line-height:28px;
+
+}
+
+.section h2{
+
+font-size:28px;
+
+}
+
+.story{
+
+font-size:16px;
+
+line-height:30px;
+
+}
+
+.letter{
+
+padding:22px;
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+.card img{
+
+height:220px;
+
+}
+
+.gallery img{
+
+height:220px;
+
+}
+
+.final h1{
+
+font-size:36px;
+
+}
+
+.final p{
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+button{
+
+width:100%;
+
+max-width:320px;
+
+}
+
+}
